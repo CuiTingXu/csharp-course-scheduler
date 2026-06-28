@@ -1,0 +1,2 @@
+在MainForm.cs文件内下面这行添加自己的性命：
+authorLabel.Text = "开发者：[请填写您的姓名]";

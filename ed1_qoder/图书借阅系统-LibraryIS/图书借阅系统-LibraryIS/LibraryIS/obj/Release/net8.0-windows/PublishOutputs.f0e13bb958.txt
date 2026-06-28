@@ -1,0 +1,6 @@
+H:\桌面\C教材编写2024\发布的版本\LibraryIS.exe
+H:\桌面\C教材编写2024\发布的版本\LibraryIS.dll
+H:\桌面\C教材编写2024\发布的版本\LibraryIS.deps.json
+H:\桌面\C教材编写2024\发布的版本\LibraryIS.runtimeconfig.json
+H:\桌面\C教材编写2024\发布的版本\LibraryIS.pdb
+H:\桌面\C教材编写2024\发布的版本\LiteDB.dll

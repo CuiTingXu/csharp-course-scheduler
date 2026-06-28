@@ -1,0 +1,77 @@
+{
+  "Courses": [
+    {
+      "Id": 1,
+      "CourseName": "\u6570\u5B66",
+      "Teacher": "A",
+      "Classroom": "101",
+      "DayOfWeek": 1,
+      "StartSection": 1,
+      "EndSection": 4,
+      "Remarks": "",
+      "CourseCode": "1",
+      "Credits": 1,
+      "CourseType": "\u5FC5\u4FEE",
+      "DisplayColor": {
+        "R": 0,
+        "G": 0,
+        "B": 0,
+        "A": 0,
+        "IsKnownColor": false,
+        "IsEmpty": true,
+        "IsNamedColor": false,
+        "IsSystemColor": false,
+        "Name": "0"
+      }
+    },
+    {
+      "Id": 2,
+      "CourseName": "\u82F1\u8BED",
+      "Teacher": "B",
+      "Classroom": "C301",
+      "DayOfWeek": 2,
+      "StartSection": 3,
+      "EndSection": 4,
+      "Remarks": "",
+      "CourseCode": "2",
+      "Credits": 1,
+      "CourseType": "\u9009\u4FEE",
+      "DisplayColor": {
+        "R": 0,
+        "G": 0,
+        "B": 0,
+        "A": 0,
+        "IsKnownColor": false,
+        "IsEmpty": true,
+        "IsNamedColor": false,
+        "IsSystemColor": false,
+        "Name": "0"
+      }
+    },
+    {
+      "Id": 3,
+      "CourseName": "\u5316\u5B66",
+      "Teacher": "CC",
+      "Classroom": "A605",
+      "DayOfWeek": 4,
+      "StartSection": 8,
+      "EndSection": 9,
+      "Remarks": "",
+      "CourseCode": "3",
+      "Credits": 1,
+      "CourseType": "\u5FC5\u4FEE",
+      "DisplayColor": {
+        "R": 255,
+        "G": 255,
+        "B": 224,
+        "A": 255,
+        "IsKnownColor": true,
+        "IsEmpty": false,
+        "IsNamedColor": true,
+        "IsSystemColor": false,
+        "Name": "LightYellow"
+      }
+    }
+  ],
+  "NextId": 4
+}

@@ -1,0 +1,53 @@
+{
+  "Courses": [
+    {
+      "Id": 1,
+      "CourseName": "\u6570\u5B66",
+      "Teacher": "\u738B\u6570\u5B66",
+      "Classroom": "A301",
+      "DayOfWeek": 1,
+      "StartSection": 1,
+      "EndSection": 4,
+      "Remarks": "",
+      "CourseCode": "01",
+      "Credits": 2,
+      "CourseType": "\u5FC5\u4FEE",
+      "DisplayColor": {
+        "R": 255,
+        "G": 255,
+        "B": 224,
+        "A": 255,
+        "IsKnownColor": true,
+        "IsEmpty": false,
+        "IsNamedColor": true,
+        "IsSystemColor": false,
+        "Name": "LightYellow"
+      }
+    },
+    {
+      "Id": 2,
+      "CourseName": "\u82F1\u8BED",
+      "Teacher": "\u738B\u82F1",
+      "Classroom": "B201",
+      "DayOfWeek": 2,
+      "StartSection": 5,
+      "EndSection": 7,
+      "Remarks": "",
+      "CourseCode": "02",
+      "Credits": 1,
+      "CourseType": "\u5FC5\u4FEE",
+      "DisplayColor": {
+        "R": 255,
+        "G": 255,
+        "B": 224,
+        "A": 255,
+        "IsKnownColor": true,
+        "IsEmpty": false,
+        "IsNamedColor": true,
+        "IsSystemColor": false,
+        "Name": "LightYellow"
+      }
+    }
+  ],
+  "NextId": 3
+}

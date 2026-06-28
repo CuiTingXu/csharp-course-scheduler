@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>H:\桌面\C教材编写2024\程序文件\图书管理最终版本\LibraryIS\LibraryIS\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Fm_Book_Borrow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_Book_Cancel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_Book_Return.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_DB_ShowTables.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_Logging.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_NewBook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_Person_Cancel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_Person_Query.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_Person_ReturnBook.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_Register_Stu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Fm_Register_Teach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

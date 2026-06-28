@@ -1,0 +1,4 @@
+F:\TRAE\Trae_international\projects\3130382967860662250_160_cyuyan\ed1_qoder\my\CourseScheduleHelper\obj\Debug\net6.0-windows\CourseScheduleHelper.GeneratedMSBuildEditorConfig.editorconfig
+F:\TRAE\Trae_international\projects\3130382967860662250_160_cyuyan\ed1_qoder\my\CourseScheduleHelper\obj\Debug\net6.0-windows\CourseScheduleHelper.AssemblyInfoInputs.cache
+F:\TRAE\Trae_international\projects\3130382967860662250_160_cyuyan\ed1_qoder\my\CourseScheduleHelper\obj\Debug\net6.0-windows\CourseScheduleHelper.AssemblyInfo.cs
+F:\TRAE\Trae_international\projects\3130382967860662250_160_cyuyan\ed1_qoder\my\CourseScheduleHelper\obj\Debug\net6.0-windows\CourseScheduleHelper.csproj.CoreCompileInputs.cache
